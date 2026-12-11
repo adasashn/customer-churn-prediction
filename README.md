@@ -4,7 +4,6 @@ An end-to-end machine learning project that predicts whether a telecom customer 
 
 ## Problem
 Customer churn is costly for subscription-based businesses. This project builds classification models to identify customers who may cancel their subscriptions.
-
 ## Dataset
 Download the **Telco Customer Churn** CSV dataset from Kaggle:
 
